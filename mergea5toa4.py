@@ -11,11 +11,10 @@ def merge_fixed_rotation(file1, file2, output_file):
 
     new_page = PageObject.create_blank_page(width=A4_W, height=A4_H)
 
-    pages = []
-    pages.append(reader2.pages[0]) if reader2 else None
-    pages.append(reader1.pages[0]) if reader1 else None
-
-    for i, p in enumerate(pages):
+    for i, r in enumerate([reader2, reader1]):
+        if r is None:
+            continue
+        p = r.pages[0]
         p.mediabox.right = 1000
         p.mediabox.top = 1000
 

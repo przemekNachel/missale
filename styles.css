@@ -69,14 +69,6 @@ p {
     text-align: justify;
     line-height: 1.0;
 }
-.redirect {
-    color: #ee1d23;
-    text-indent: 15px;
-    font-size: 3mm;
-    margin-bottom: 10px;
-    text-align: justify;
-    line-height: 1.0;
-}
 .date-info {
     text-align: center;
     font-style: italic;

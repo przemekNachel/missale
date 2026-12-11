@@ -173,10 +173,6 @@ p {
     padding-right: 5px;
 }
 
-/* The answer (Chcę.) is glued to the far right */
-.dialog .odp {
-    float: right;
-}
 
 .czytanie {
     font-size: 3mm;

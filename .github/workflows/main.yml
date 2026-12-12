@@ -34,6 +34,9 @@ jobs:
       - name: Run script
         run: python htmltopdf.py
 
+      - name: Generate guidance page (0.html)
+        run: python zasady_pdf.py
+
       - name: create-pages-to-print
         run: |
           mkdir -p public 

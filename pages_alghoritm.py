@@ -52,4 +52,4 @@ for paper in prepare_papers(number_of_pages):
     created.append(f"sheet_{br}{bl}{l}{r}.pdf")
     merged += 2
 fff =["<html><body style='font-family:sans-serif; text-align:center; padding:50px;'><p>Sheet to print: <a href='{}' style='font-size:20px;'>{}</a></p>".format(f,f) for f in created]
-print("<html><body style='font-family:sans-serif; text-align:center; padding:50px;'><h1>PDF Generated Successfully</h1><p>All pages: <a href='missale_ready.pdf' style='font-size:20px;'>missale_ready.pdf</a></p>{}</body></html>".format("".join(fff)))
+print("<html><body style='font-family:sans-serif; text-align:center; padding:50px;'><h1>PDF Generated Successfully</h1><p>All pages: <a href='missale_ready.pdf' style='font-size:20px;'>missale_ready.pdf</a></p><p>Zasady dla gości: <a href='zasady.pdf' style='font-size:20px;'>zasady.pdf</a></p>{}</body></html>".format("".join(fff)))
